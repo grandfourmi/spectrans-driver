@@ -1,0 +1,17 @@
+# IntelliJ
+.idea/
+
+# Gradle
+.gradle/
+build/
+
+# Android
+local.properties
+captures/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
