@@ -1,7 +1,6 @@
 # SpecTrans Driver
 
 Демо версия Android-приложения для водителей мусоровозов для отчетности факта, объемов загрузки.
-
 ## Возможности
 
 - получение маршрута с backend
@@ -41,11 +40,10 @@ Excel
 
 ## Screenshots
 
+| Main | Loading Point |
+|------|---------------|
+| ![](screenshots/main_screen.png) | ![](screenshots/loading_point.png) |
 
-
-
-
-"C:\Users\SAMSUNG\AppData\Local\Android\Sdk\platform-tools\adb.exe" reverse tcp:8080 tcp:8080
-
-"C:\Users\SAMSUNG\AppData\Local\Android\Sdk\platform-tools\adb.exe" reverse --list
-
+| Complete | Photo |
+|----------|-------|
+| ![](screenshots/complete_point.png) | ![](screenshots/photo_preview.png) |
