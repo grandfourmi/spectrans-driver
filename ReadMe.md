@@ -40,10 +40,10 @@ Excel
 
 ## Screenshots
 
-| Main | Loading Point |
-|------|---------------|
-| ![](screenshots/main_screen.png) | ![](screenshots/loading_point.png) |
+| Main                             | Loading Point |
+|----------------------------------|---------------|
+| ![](screenshots/main_screen.jpg) | ![](screenshots/loading_point.jpg) |
 
 | Complete | Photo |
 |----------|-------|
-| ![](screenshots/complete_point.png) | ![](screenshots/photo_preview.png) |
+| ![](screenshots/complete_point.jpg) | ![](screenshots/photo_preview.jpg) |
